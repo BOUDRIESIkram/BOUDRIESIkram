@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hey there! 👋
 
-<!--
-**BOUDRIESIkram/BOUDRIESIkram** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm **Ikram**, a Computer Science student at the National Higher School of Advanced Technologies (ENSTA), Algeria, specializing in **Systems Security**.
 
-Here are some ideas to get you started:
+I'm particularly interested in **Cybersecurity**, with a passion for understanding how systems work, exploring security challenges, and building meaningful solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring technology, solving problems, and turning ideas into reality.
+
+My main tools are Java, Python, C, SQL, and Linux.
+
+Currently learning, experimenting, and expanding my knowledge in systems security and cybersecurity.
+
+**Building, Learning & Creating.** 🌱
